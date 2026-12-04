@@ -1,0 +1,108 @@
+
+# Created by https://www.toptal.com/developers/gitignore/api/node
+# Node.js Git Ignore
+
+### Node ###
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Instrumented libraries
+lib-cov/
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Grunt
+.grunt/
+
+# Bower
+bower_components/
+
+# Node native addons
+build/Release/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# TypeScript
+*.tsbuildinfo
+
+# npm cache
+.npm/
+
+# ESLint and Stylelint
+.eslintcache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# REPL history
+.node_repl_history
+
+# npm pack
+*.tgz
+
+# Yarn
+.yarn-integrity
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Environment variables - NEVER UPLOAD
+.env
+.env.*
+!.env.example
+
+# Build and framework outputs
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+dist/
+.vuepress/dist/
+.temp/
+.docusaurus/
+.svelte-kit/
+
+# Serverless
+.serverless/
+.webpack/
+.fusebox/
+.dynamodb/
+
+# VS Code
+.vscode-test/
+
+# Temporary uploaded files
+public/temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+public/temp
