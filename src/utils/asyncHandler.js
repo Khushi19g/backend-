@@ -1,16 +1,14 @@
-const asyncHandler = (requestHandler) => {
-  (req, res, next) => {
-    Promise.resolve(requestHandler(req, res, next)).catch((err) => next(err)) 
-  }
-}
+const asyncHandler = (requestHandler) => (req, res, next) => {
+  Promise.resolve(requestHandler(req, res, next)).catch(next);
+};
+
+export { asyncHandler };
 
 
 
 
 
 
-
-export{asyncHandler}
 //wrapper function bna rhe h jo har jo jagah use hoga (by try catch)
 // const asyncHandler = (fn) => async(req,res,next)=>{
 //     try{

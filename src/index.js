@@ -1,10 +1,11 @@
 
 import detenv from "dotenv";
 import connectDB from "./db/index.js";
+import { app } from "./app.js";
 
 
 detenv.config({
-  path: ".env"
+  path: "./.env"
 });
 connectDB()
 .then(() => {
